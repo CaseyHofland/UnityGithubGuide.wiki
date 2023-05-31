@@ -17,5 +17,6 @@ This guide aims to provide handles on using Git with Unity. It provides simplifi
 | [Plastic SCM](https://www.plasticscm.com/download) | optional* | required for [Fork](https://git-fork.com/) |
 
 # FAQ
-- “I use a different version control system, do I still need to install Git?”
+> I use a different version control system, do I still need to install Git?
+
 A lot of Unity coders are opting to distribute their code in [packages] (https://docs.unity3d.com/Manual/PackagesList.html) via git these days. If a Unity project makes use of such packages, you will need to have Git (and Git LFS) installed.
