@@ -10,8 +10,6 @@ This guide aims to provide handles on using Git with Unity. It provides simplifi
 # Downloads
 In order to use Git with Unity efficiently you will need the following applications. 
 
-Fork is a fast and friendly git client targeted at git experts and novices alike. I highly recommend it and tutorials in this guide use Fork for convenience.
-
 | Application | Importance | Installation Notes |
 | --- | --- | --- |
 | [Unity Version x.x.x](https://unity.com/releases/editor/archive) | required |
@@ -19,6 +17,8 @@ Fork is a fast and friendly git client targeted at git experts and novices alike
 | [Git LFS](https://git-lfs.com/) | required | leave all settings default |
 | [Fork](https://git-fork.com/) | recommended |
 | [Plastic SCM](https://www.plasticscm.com/download) | recommended* | required for Scene merging using Fork |
+
+Fork is a fast and friendly git client targeted at git experts and novices alike. I highly recommend it and tutorials in this guide use Fork for convenience.
 
 # FAQ
 > I use a different version control system, do I still need to install Git?
